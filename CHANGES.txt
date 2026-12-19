@@ -1,0 +1,178 @@
+uniVerse — نسخة v382 (19 ديسمبر 2026)
+=====================================
+
+- صور الأخبار: أسبوع الحياة الطلابية والتخرّج والتقديم المبكر بقى لكل خبر
+  صورة ليها علاقة بموضوعه بدل صور الحرم العامة.
+- الصفحات الإنجليزية: كروت الكليات في منيو "الكليات والبرامج" كانت عربي
+  (38 صفحة) وبقت إنجليزي، و"روابط سريعة" في 3 صفحات بقت QUICK LINKS.
+  مفيش نص عربي متبقي في الصفحات الإنجليزية غير زرار "العربية".
+- صور منيو الكليات كانت بتتحمّل وقت فتح المنيو فقط (تأخير وظهور متأخر)،
+  بقت تتحمّل مع الصفحة.
+- اتشال رابط "لوحة الطالب" من قائمة الأنظمة الرقمية.
+- صفحة دخول البورتال: البيانات التجريبية متعبّية تلقائيًا والدخول بيدخل
+  على البوابة على طول.
+
+فحص الصور: 380 صورة في الموقع، كل الملفات موجودة، مفيش صورة مكسورة ولا
+ممدودة، وكل صورة بدقة كافية لحجم عرضها.
+
+uniVerse — نسخة v380 (19 ديسمبر 2026)
+=====================================
+
+- النسخة دي هي v378 بالظبط، بدون زرار أدوات الوصول (اتشال بطلبك).
+- كل تحسينات السرعة والوصولية والتثبيت على الموبايل من v378 موجودة زي ما هي.
+
+uniVerse — نسخة v378 (19 ديسمبر 2026)
+=====================================
+
+تطوير التفاصيل التقنية اللي كانت ناقصة
+- الصور اللي تحت الشاشة بقت تتحمّل وقت الحاجة (lazy loading) مع decoding
+  غير متزامن: الصفحات بتفتح أسرع، خصوصًا على الموبايل والنت الضعيف.
+- قارئات الشاشة: كل حقول الإدخال (36 حقل) بقى ليها اسم مقروء، وتسلسل
+  العناوين اتظبط في 42 صفحة (h1 ← h2 ← h3) من غير أي تغيير في الشكل.
+- الموقع بقى قابل للتثبيت على الموبايل كتطبيق (manifest + أيقونات + لون
+  الثيم) — بيظهر زرار "إضافة للشاشة الرئيسية".
+- خريطة الموقع (sitemap.xml) اتحدثت: صفحة الإرشاد الأكاديمي كانت ناقصة.
+- إعادة فحص كاملة بعد كل التغييرات: 78 صفحة على 1440 و390 — صفر أخطاء
+  كونسول، صفر صور مكسورة، صفر خروج أفقي.
+
+uniVerse — نسخة v377 (19 ديسمبر 2026)
+=====================================
+
+كارت المبنى بقى كامل التفاصيل
+- فوق قائمة القاعات، الكارت بقى فيه: عدد الأدوار، عدد القاعات، وإجمالي
+  عدد المقاعد في المبنى.
+- مواعيد العمل، ورقم تحويلة التليفون، وملاحظة الوصول للمبنى.
+- شرائح المرافق المتاحة (مدرجات، معامل، مكتبة، كافيتريا، عيادة… إلخ)
+  لكل مبنى من الـ12.
+- الكارت شغال على الموبايل والديسكتوب، عربي وإنجليزي.
+- أيقونات الكارت (المواعيد / التواصل / الوصول) بقت أيقونات SVG مرسومة،
+  مش رموز إيموجي، عشان تظهر صح على كل الأجهزة والمتصفحات.
+- نص خانة البحث في الخريطة اتقصّر عشان يبان كامل من غير قطع.
+
+مراجعة شاملة للويب سايت كله (78 صفحة)
+- كرول كامل لكل الصفحات (39 عربي + 39 إنجليزي) على 1440px و390px:
+  صفر أخطاء كونسول، صفر صور مكسورة، صفر طلبات فاشلة، صفر خروج أفقي.
+- كل الروابط الداخلية والمراسي (anchors) اتفحصت: مفيش ولا رابط مكسور.
+- كل صفحة: عنوان h1 واحد، وصف meta، viewport، واتجاه صحيح (RTL/LTR).
+- فحص بصري للصفحات الرئيسية على الموبايل والديسكتوب (الرئيسية، المقررات،
+  التقديم، البوابة، التواصل، الخريطة).
+
+uniVerse — نسخة v376 (19 ديسمبر 2026)
+=====================================
+
+الخريطة بقت شكل حرم جامعي حقيقي (خرائطية كاملة)
+- شبكة طرق: طريق رئيسي من البوابة الرئيسية + طريق دائري، أسفلت بحدود أرصفة
+  وخطوط فاصلة في النص، وطرق فرعية وممرات مشي للمباني.
+- استاد حقيقي: مضمار جري بحاراته وخطوطه + ملعب داخلي.
+- مواقف سيارات مرسومة بخطوط الانتظار (حوالي 240 مكان).
+- ميدان رئيسي أمام البوابة بالبلاط وخطوط التقسيم + نافورة.
+- ملاعب رياضية (ملعبان) + حديقة بأشجار + بحيرة.
+- مباني بأحجام حقيقية: كل مبنى أكتر من كتلة (أجنحة بارتفاعات مختلفة)،
+  مش صندوق واحد.
+- بوصلة شمال + مقياس رسم (100 م) + علامة "أنت هنا" عند البوابة.
+- أسماء الطرق والحديقة والملاعب على الخريطة.
+
+تفاصيل المباني (من v374/v375 وزيها)
+- تضغط أي مبنى → كارت في اللوحة الجانبية: التصنيف، الوصف، أزرار الأدوار،
+  مخطط أرضي مبسّط للدور، وقائمة القاعات والمعامل بكودها ونوعها وعدد المقاعد.
+- البحث بيدور جوه 79 قاعة ومعمل ومكتب على 12 مبنى، ويفتح المبنى على الدور الصح.
+- ألوان من بالِت الموقع، بدون أي أصفر.
+
+ملاحظة أمانة: التخطيط توضيحي (مش مساحي)، وأرقام القاعات والمقاعد بيانات
+تجريبية للعرض — لو عندك الجدول الحقيقي ابعتهولي وأنا أستبدله بالظبط.
+
+تم الاختبار على 1440px و390px بالعربي والإنجليزي: صفر أخطاء كونسول، صفر سكرول أفقي.
+
+v397 (19 Dec): alt text on 18 content images (AR+EN), removed 3 duplicate uv-deanline style blocks from the 12 faculty pages, larger checkboxes/radios (18px, brand accent) with 40px tap rows, 40px auth links (forgot password, back to home), tighter-to-correct portal section heading gap.
+v398 (19 Dec): image quality pass - brand logo now served as SVG (was a 96px PNG stretched to 84px on retina), faculty cards given 1200w sources with accurate sizes, high-density 2x sources for the low-res student/graduation/archway/robot photos, srcset descriptors corrected against real file widths (20 fixes, incl. a duplicate drone-r7 entry). Verified: every image on the home page at 390px/3x now has at least 0.91x density, none below.
+v399 (19 Dec): fixed absolute /assets/ paths introduced in v398 (they would 404 on the GitHub Pages subpath) and a doubled ../../ prefix on the English home/landing news card. Full srcset validation: 0 broken refs, 0 wrong width descriptors. All 86 pages audited at 390px/3x: no image below 0.9x density.
+v400 (19 Dec): apply form - new "Required documents" step (birth certificate + Form 6 military status, file uploads, reviewed in the summary), certificate year is now a free text box validated 1990-2027, nationality select expanded to 52 countries grouped as Arab / foreign (AR + EN). show() step limit was hardcoded to 5 and now follows the panel count.
+v401 (19 Dec): document upload fields restyled (full width, brand file button, focus ring) so the native "No file chosen" text is no longer clipped on mobile.
+v402 (19 Dec): apply form end-to-end verified (fill all 6 steps, upload both documents, submit -> success screen with application number). Fixed submit handler validating step 5 instead of 6, and updated the "five steps" copy in the hero and meta descriptions to six.
+
+=== v403 (2026-12-19) ===
+- canonical added to portal-login.html + en/portal-login.html (last 2 pages missing it)
+- verified: search AR/EN, calculator, campus-map pins (AR/EN, 1440/390), tour steps, portal pay modal
+
+=== v404 (2026-12-19) ===
+- FIX: nav mega menu "Faculties & Programs" opened ~300-440px away from its trigger (anchored to the nav container instead of the item). Root cause: assets/v11.css set `.mnav>div.hasmega{position:static}` + `.dd.mega{left:auto;right:0}`. Now the parent is position:relative and the panel anchors to the item with logical inset (works LTR+RTL).
+- FIX: last nav item dropdown ("Digital Systems" / "الأنظمة الرقمية") overflowed the viewport at 1101-1280px; now edge-anchored.
+- v403: canonical added to portal-login.html + en/portal-login.html.
+
+=== v405 (2026-12-19) ===
+- REMOVED "دليل المقررات / Course Catalog" from the header mega menu (stays in footer + homepage card for now).
+- ADDED "البوابة الإلكترونية / Student Portal" as first item in the Digital Systems dropdown -> portal-login.html (was unreachable from the nav).
+- Sign-in button now goes to portal-login.html (was linking to the LMS site), no longer opens a new tab.
+- Mega menu redesigned: compact 320px panel anchored under its item, header rule, 13-14px links with hover, last item as accent CTA button.
+- Verified on 1440 AR/EN and 390 mobile.
+
+=== v406 (2026-12-19) ===
+- Digital Systems dropdown renamed: بوابة الطالب / LMS / المساعد الذكي / التخطيط (EN: Student Portal / LMS / Smart assistant / Planning).
+- Hero meta + ghost CTA text shadow for legibility (no overlay layer added).
+- Full audit: 86 pages x 1440 & 390 = 172 loads, 0 JS errors, 0 broken images (274 imgs), 0 horizontal overflow, 0 missing local links, 0 duplicate ids, all images have alt.
+- Flows: Sign In -> portal-login -> dashboard OK; dropdown portal link OK; apply form 24 required fields OK.
+
+=== v407 (2026-12-19) ===
+- FIX: index.html and landing.html were two DIFFERENT homepages (landing lacked the #faculties section and had a duplicated #quick heading). landing.html + en/landing.html are now byte-identical copies of index.html / en/index.html.
+- Verified portal end-to-end: login 2023413 -> portal.html; course registration add works (5 -> 6 courses, hours + schedule update); fee payment modal 6,026 EGP; receipt, advisor card, hours cap 12-18, deadline 20 Dec.
+
+=== v408 (2026-12-19) ===
+- Registration deadline moved to 20 January: advising add/drop now "8 ديسمبر – 20 يناير" (EN "8 December – 20 January") in AR+EN; portal "days to registration close" is now a live counter to 20 Jan 2027 (shows 33 today) instead of a hardcoded 12.
+
+=== v409 (2026-12-19) ===
+- NEW: lms-login.html + en/lms-login.html — a username/password screen (same design as the portal login) that opens UniVerse LMS after sign-in.
+- The "LMS" item in the Digital Systems menu now opens lms-login.html first instead of jumping straight to the external LMS (all 86 pages).
+- Portal item + Sign In button already go to portal-login.html first.
+- Verified: nav LMS -> lms-login.html -> submit -> LMS URL; portal-login -> submit -> portal.html; 0 JS errors.
+
+=== v410 (2026-12-19) ===
+- THE LMS NOW LIVES INSIDE OUR FOLDER: built from source with relative base and copied to /lms/ (index.html + assets). No dependency on the friend repo or its GitHub Pages deploy.
+- Sign In button -> lms/index.html (the LMS username/password screen), per his instruction.
+- "LMS" menu item -> lms/index.html (its own login), so there is no double login. Removed the interim lms-login.html pages.
+- "بوابة الطالب" menu item -> portal-login.html (portal username/password).
+- Verified locally: lms/index.html loads with 0 failed asset requests, 0 JS errors; Doctor/TA login (dr.khaled@universe.edu) lands on the dashboard and "Create course" is NOT visible.
+
+=== v411 (2026-12-19) ===
+- FIX: 172 broken links — every en/ page pointed to lms/index.html (which resolves to en/lms/index.html and does not exist). EN pages now use ../lms/index.html.
+- FIX: 13 pages still pointed at the external UniVerse-LMS GitHub Pages URL in cards/footers; all now go to our bundled lms/index.html (target=_blank removed).
+- Verified 0 broken local refs across all 86 pages; AR/EN parity 43/43; every page has a title and a meta description.
+- Full crawl 86 pages x 1440 + 390: 0 JS errors, 0 overflow, 0 broken images.
+- LMS student routes (My Courses, Assignments, Grades, Attendance, Finance, Requests) at 390 and 1440: all load, 0 overflow, 0 errors.
+
+=== v412 (2026-12-19) ===
+- FIX: the bundled LMS showed a BLANK page when opened from the downloaded folder (file://). Cause: the Vite build shipped an ES-module script, which the browser blocks on file://. Rebuilt as a classic IIFE bundle (assets/app.js + assets/style.css, no type=module) — it now opens by double-clicking lms/index.html.
+- LMS links open in a new tab again (target=_blank rel=noopener) on the nav item, cards, footers and the Sign In button.
+- Verified over file://: index.html, lms/index.html, portal-login.html, courses.html, apply.html all render with 0 broken images and 0 console errors.
+
+=== v413 (2026-12-19) ===
+- Portal registration rebuilt as a basket flow: college chips (كل الكليات / حاسبات ومعلومات / هندسة), tapping a course adds it to a visible basket instead of registering it, basket shows hours and a remove action, and one button "تسجيل المقررات المختارة" registers them and moves to the الإرشاد tab.
+- Conflicting / unavailable courses are refused with a reason instead of silently failing.
+- Added ENG210/ENG230/ENG250 so the هندسة college has its own courses inside the portal.
+- Every LMS link (nav, cards, footers, Sign In) opens in a new tab.
+
+=== v418 (2026-12-19) ===
+- FIX (major): five of the seven portal tabs (الإرشاد، المصاريف والإيصالات، السجل الأكاديمي، الخطة الدراسية، الخدمات) rendered BLANK. Cause: unbalanced </div> tags — the fees/record/plan/advising/services panels were nested inside the registration panel, so they were hidden whenever registration was not the active tab. Same bug fixed in en/portal.html.
+- FIX: the last three course cards in the registration pick-list were nested inside each other instead of stacking as siblings (missing closing div per card), plus 3 malformed <bdi>…</span></bdi> tag pairs.
+- FIX: contact.html and en/contact.html had an unclosed .wrap inside the map section, so the CTA band and the footer were rendered inside the map's container.
+- HD banners: 35 header photos regenerated at 1920px (assets/photos/hd/…) and wired with a min-width:900px media query, so banners are crisp on desktop while phones still get the light 780px file. Total added weight ~4.8 MB.
+- about.html / en/about.html: the body figure no longer repeats the banner photo (switched to a different campus shot).
+- Audited all 87 pages for tag balance: 0 unbalanced files.
+- Verified 87 pages × 1440 and × 390: 0 JS errors, 0 overflow, 0 broken images. All 7 portal tabs verified to render content in AR and EN.
+
+=== v419 (2026-12-19) ===
+- FIX: the per-course actions in the portal registration tab (حذف / إعادة / التماس) were dead links that did nothing. They now work: حذف drops the course and live-updates the registered hours, the invoice basis and the totals; إعادة restores it; التماس sends a petition and increments the open-requests counter on the Services tab. Each action confirms with a short toast. Same behaviour in en/portal.html (Drop / Retake / Petition).
+- FIX: the six "تقديم طلب" buttons on the Services tab were dead; they now open request.html in a new tab.
+- FIX: the "المقررات المسجلة" table sat inside the narrow pick-list column (602px of a 1232px panel); it is now a full-width block under the two-column area, in both languages.
+- Verified: portal login, all 7 tabs, drop/restore/petition flows in AR and EN, over http and file://; LMS link opens from the site nav, and student / doctor / admin logins each land in their own workspace.
+
+=== v420 (2026-12-19) ===
+- LMS Arabic: the language switch (Settings → العربية) now actually covers the interface. Added ~105 translations to the built app's dictionary and routed the "preview data only" banner through the translator.
+- Now Arabic in all three workspaces: every page title, subtitle and eyebrow (student 10 pages, doctor 11, admin 17), the full admin sidebar and its 17 section names, and the top banner on every page. RTL direction was already correct and is unchanged.
+- Verified: AR walk of all 38 sections across student/doctor/admin — 0 untranslated page headers, 0 JS errors, 0 horizontal overflow; English walk unchanged (0 errors, 0 overflow); app.js passes a syntax check.
+- Still English inside page bodies (table headers, buttons, card titles, row data). That is the next batch.
+
+=== v421 (2026-12-19) ===
+- LMS readability: the whole type scale was 6-10px; it is now 13-16px with 1.55-1.6 line height, matching the student portal's reading size. 305 font-size declarations rescaled, headings scaled with them.
+- LMS Arabic, batch 2: ~160 more dictionary entries and their render sites routed through the translator — table headers, buttons, stat labels, card titles, invoice line items, the fees note and the payment button now read Arabic. Combined with v420, every page title, subtitle, eyebrow, sidebar item, table header, card title and primary button is Arabic across all three workspaces.
+- FIX: the finance page's two tables were clipped on the left in RTL after the type scale-up (560px tables inside 534px cards); the finance grid now stacks and the tables use the full card width.
+- Verified: 38 sections x AR and EN x 1440 and 390 — 0 JS errors, 0 horizontal overflow, 0 clipped containers; app.js passes a syntax check.
